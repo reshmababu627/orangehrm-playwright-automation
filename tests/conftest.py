@@ -9,6 +9,7 @@ def browser_context_args(browser_context_args):
             "width": 1280,
             "height": 720,
         },
+        "locale": "en-US",
     }
 
 @pytest.hookimpl(hookwrapper=True)
